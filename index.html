@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Genesis X Privacy Policy — Your Privacy, Our Priority.">
+  <meta name="theme-color" content="#05091d">
+  <title>Privacy Policy | Genesis X</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #05091d; --panel: #0b1430; --panel2: #101d3d;
+      --text: #eef5ff; --muted: #a9b8d4; --cyan: #35e7ff;
+      --blue: #267cff; --purple: #b34dff; --line: rgba(71,190,255,.25);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background:
+        radial-gradient(ellipse at 50% -15%, rgba(26,115,255,.25), transparent 55%),
+        radial-gradient(ellipse at 100% 35%, rgba(156,50,255,.10), transparent 42%),
+        var(--bg);
+      color: var(--text); font: 16px/1.7 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+    a { color: var(--cyan); }
+    .wrap { width: min(100% - 32px, 900px); margin: 0 auto; }
+    header { padding: 54px 0 30px; text-align: center; }
+    .mark {
+      width: 82px; height: 82px; margin: 0 auto 18px; display: grid; place-items: center;
+      border-radius: 24px; font-weight: 900; font-size: 32px; letter-spacing: -3px;
+      color: white; background: linear-gradient(145deg,#08dfff,#2457ff 55%,#a52cff);
+      box-shadow: 0 0 22px rgba(0,210,255,.55), 0 0 50px rgba(124,56,255,.25);
+      border: 1px solid rgba(255,255,255,.55);
+    }
+    .eyebrow { color: var(--cyan); text-transform: uppercase; letter-spacing: .22em; font-size: 12px; font-weight: 800; }
+    h1 { margin: 8px 0 0; font-size: clamp(34px,7vw,58px); line-height: 1.1; letter-spacing: -.04em; }
+    .gradient { background: linear-gradient(90deg,#fff,#75eaff 45%,#bd7bff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .tagline { margin: 16px 0 0; color: #dceaff; font-size: clamp(17px,3vw,22px); font-weight: 650; }
+    .intro { max-width: 650px; margin: 12px auto 0; color: var(--muted); }
+    .meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
+    .chip { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; color: #c9eaff; background: rgba(16,36,75,.55); font-size: 13px; }
+    .layout { display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 22px; align-items: start; padding: 18px 0 60px; }
+    nav, article, .contact {
+      background: linear-gradient(145deg,rgba(13,26,57,.96),rgba(7,15,36,.96));
+      border: 1px solid var(--line); border-radius: 20px;
+      box-shadow: 0 12px 42px rgba(0,0,0,.22);
+    }
+    nav { position: sticky; top: 16px; padding: 18px; }
+    nav strong { display: block; margin-bottom: 10px; color: #e8f8ff; }
+    nav a { display: block; padding: 6px 0; color: var(--muted); text-decoration: none; font-size: 13px; }
+    nav a:hover { color: var(--cyan); }
+    article { padding: clamp(20px,4vw,38px); }
+    .notice { border-left: 3px solid var(--cyan); padding: 12px 16px; background: rgba(26,112,200,.12); border-radius: 0 12px 12px 0; color: #d9ecff; margin-bottom: 28px; }
+    section { scroll-margin-top: 20px; padding: 0 0 23px; margin: 0 0 23px; border-bottom: 1px solid rgba(120,170,230,.15); }
+    section:last-child { border: 0; padding-bottom: 0; margin-bottom: 0; }
+    h2 { font-size: 20px; margin: 0 0 9px; color: #f4f8ff; }
+    p { margin: 8px 0; color: #c1cee3; }
+    ul { color: #c1cee3; padding-left: 22px; }
+    li { margin: 5px 0; }
+    .contact { margin: 0 0 60px; padding: 24px; text-align: center; }
+    .contact h2 { color: var(--cyan); }
+    .contact p { margin-bottom: 4px; }
+    footer { padding: 24px 0 38px; text-align: center; color: #8294b5; font-size: 13px; }
+    footer b { color: #c8eaff; }
+    @media (max-width: 700px) {
+      header { padding-top: 36px; }
+      .layout { grid-template-columns: 1fr; }
+      nav { position: static; }
+      nav .links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="mark" aria-label="Genesis X logo">GX</div>
+    <div class="eyebrow">Genesis X · Privacy Center</div>
+    <h1 class="gradient">Privacy Policy</h1>
+    <p class="tagline">Your Privacy, Our Priority.</p>
+    <p class="intro">This page explains how Genesis X handles information when you use the application and its optional encrypted backup feature.</p>
+    <div class="meta">
+      <span class="chip">Effective date: December 1, 2026</span>
+      <span class="chip">Last reviewed: December 1, 2026</span>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <nav aria-label="Privacy policy contents">
+      <strong>On this page</strong>
+      <div class="links">
+        <a href="#intro">1. Introduction</a>
+        <a href="#information">2. Information</a>
+        <a href="#local">3. Local storage</a>
+        <a href="#drive">4. Google Drive backup</a>
+        <a href="#security">5. Security</a>
+        <a href="#use">6. How we use data</a>
+        <a href="#sharing">7. Sharing</a>
+        <a href="#ads">8. Advertising</a>
+        <a href="#retention">9. Retention</a>
+        <a href="#children">10. Children</a>
+        <a href="#rights">11. Your choices</a>
+        <a href="#changes">12. Changes</a>
+        <a href="#contact">13. Contact</a>
+      </div>
+    </nav>
+
+    <article>
+      <div class="notice"><b>Current feature note:</b> The backup feature currently supports local profile information only. Chat history, friends, recovery credentials and attachments are not currently included in backup archives. This policy should be updated as app features change.</div>
+
+      <section id="intro"><h2>1. Introduction</h2>
+        <p>Welcome to Genesis X (“we”, “our”, or “the Application”). Genesis X is designed with a local-first approach and is being developed to provide social, communication and entertainment features.</p>
+        <p>This Privacy Policy describes how information is stored, used and protected when you use Genesis X. We aim to handle information transparently and only as needed for the features you choose to use.</p>
+      </section>
+
+      <section id="information"><h2>2. Information We Handle</h2>
+        <p>Depending on the features available in your version of Genesis X, information may include:</p>
+        <ul><li>Profile details you provide, such as a display name, profile picture or biography.</li><li>Application settings and preferences.</li><li>Information you enter into features you choose to use.</li><li>Technical information needed for application operation, security and troubleshooting.</li><li>Information needed to create or restore a backup.</li></ul>
+        <p>We do not claim that planned features are available until they have been implemented and released.</p>
+      </section>
+
+      <section id="local"><h2>3. Local Data Storage</h2>
+        <p>Genesis X follows a local-first design. Supported information may be stored directly on your Android device rather than automatically uploaded to a cloud service.</p>
+        <p>Uninstalling the Application, clearing its data, resetting your device or losing access to your device may cause locally stored information to be lost if no backup exists.</p>
+      </section>
+
+      <section id="drive"><h2>4. Optional Google Drive Backup</h2>
+        <p>Genesis X provides an optional encrypted backup and restore feature. Google authorization is requested when you choose to use backup or restore, not simply to launch the Application.</p>
+        <ul><li>The Application uses Google Identity authorization and the Google Drive API.</li><li>Backup files are stored in Google's private <code>appDataFolder</code> area for this application.</li><li>Backup archives are encrypted with AES-GCM before upload.</li><li>The current backup implementation supports local profile information only.</li><li>Chat history, friend lists, recovery credentials and attachments are not currently included.</li></ul>
+        <p>Google Drive backup is optional. Your use of Google services is also subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
+      </section>
+
+      <section id="security"><h2>5. Encryption and Data Security</h2>
+        <p>The encrypted backup feature uses AES-GCM authenticated encryption to help protect backup archives against unauthorized access and tampering. Keep your backup passphrase private and secure.</p>
+        <p>We take reasonable measures to protect information handled by the Application. However, no electronic storage or transmission method can be guaranteed to be completely secure.</p>
+      </section>
+
+      <section id="use"><h2>6. How We Use Information</h2>
+        <p>Depending on available features, information may be used to operate application functionality, save supported profile information and preferences, perform backup and restore actions you request, maintain security and diagnose technical problems.</p>
+      </section>
+
+      <section id="sharing"><h2>7. Sharing and Third-Party Services</h2>
+        <p>We do not sell personal information. When you choose to use a third-party service, such as Google Drive backup, relevant information may be processed by that service to provide the requested functionality. Third-party services operate under their own privacy policies and terms.</p>
+        <p>Information may also be disclosed where required by applicable law or reasonably necessary to protect users, the Application or others.</p>
+      </section>
+
+      <section id="ads"><h2>8. Advertising and Analytics</h2>
+        <p>Advertising or analytics services may be considered for future versions. If services such as Google AdMob or analytics providers are introduced, this policy will be updated to explain what information they process and what choices are available to users.</p>
+      </section>
+
+      <section id="retention"><h2>9. Data Retention and Deletion</h2>
+        <p>Information stored locally generally remains on your device until you delete it, clear application data or uninstall the Application. Encrypted backups may remain in Google Drive until you delete them using available application or Google account controls. Uninstalling Genesis X does not necessarily delete previously uploaded Drive backups.</p>
+      </section>
+
+      <section id="children"><h2>10. Children's Privacy</h2>
+        <p>Genesis X is not intended for children below the minimum age permitted under applicable law without required parental consent. We do not knowingly seek to collect children's personal information in violation of applicable law. Contact us if you believe a child has provided information improperly.</p>
+      </section>
+
+      <section id="rights"><h2>11. Your Privacy Choices</h2>
+        <p>Depending on the features available in your version, you may be able to manage supported profile information and preferences, choose whether to use Google Drive backup, create or restore an encrypted backup, and contact us with privacy questions.</p>
+      </section>
+
+      <section id="changes"><h2>12. Changes to This Privacy Policy</h2>
+        <p>We may update this policy when application functionality, third-party services or legal requirements change. The latest version will be made available on this page or within the Application. We will update the effective date when material changes are made.</p>
+      </section>
+
+      <section id="contact"><h2>13. Contact Us</h2>
+        <p>For questions, concerns or requests relating to this Privacy Policy, contact Genesis X Support:</p>
+        <p><b>Email:</b> <a href="mailto:mk.abdul.gm.co@gmail.com">mk.abdul.gm.co@gmail.com</a></p>
+      </section>
+    </article>
+  </main>
+
+  <div class="wrap contact">
+    <h2>Your Privacy, Our Priority.</h2>
+    <p>Thank you for choosing Genesis X.</p>
+    <p><a href="mailto:mk.abdul.gm.co@gmail.com">Contact Genesis X Support</a></p>
+  </div>
+  <footer class="wrap">© 2026 <b>Genesis X</b>. All rights reserved.</footer>
+</body>
+</html>
